@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Tanushka Kolla - AI/ML Engineer Banner" width="100%">
+  <img src="banner.svg" alt="Tanushka Kolla - AI/ML Engineer Banner" width="100%">
 </p>
 
 <div align="center">
